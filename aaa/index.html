@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A.A.A. ｜ 三冊手記 · 今夜的曲目</title><meta name="theme-color" content="#0e0d17">
+<style>#mn{--gold:#e6cba5;--hair:#d1b48c4a;--night:#0e0d17;--milk:#fbf2e5;--thin:1px solid var(--hair);width:100%;max-width:490px;position:relative;isolation:isolate;margin:auto;color:var(--milk);font:16px/1.86 Iansui,"Noto Serif TC",Songti TC,serif;letter-spacing:.04em;text-align:center;background:#100f19}
+#mn *{box-sizing:border-box}
+#mn input[type=radio]{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
+#mn label,#mn summary{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#mn label{display:flex;align-items:center;justify-content:center;min-height:45px;color:var(--gold);font-size:14px;letter-spacing:.06em;line-height:1.5}
+#mn label:hover{background-color:#ffe4bd0e}
+#mn label:active{opacity:.78}
+#mn .page{display:none;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 0%,#2a2737,transparent 67%),var(--night);height:auto;max-height:none;overflow:visible;flex-direction:column;min-height:610px}
+#mn input[type=radio]:checked+.page{display:flex;animation:mnfade .45s ease-out}
+#mn .a0{background-image:/*a0*/url("folio/a0.webp")}#mn .a1{background-image:/*a1*/url("folio/a1.webp")}#mn .a2{background-image:/*a2*/url("folio/a2.webp")}#mn .a3{background-image:/*a3*/url("folio/a3.webp")}#mn .a4{background-image:/*a4*/url("folio/a4.webp")}
+#mn .p0{background-image:/*p0*/url("folio/p0.webp")}#mn .p1{background-image:/*p1*/url("folio/p1.webp")}#mn .p2{background-image:/*p2*/url("folio/p2.webp")}#mn .p3{background-image:/*p3*/url("folio/p3.webp")}#mn .p4{background-image:/*p4*/url("folio/p4.webp")}#mn .p5{background-image:/*p5*/url("folio/p5.webp")}
+#mn .pic{position:absolute;inset:0;background-size:cover;background-position:center 22%;z-index:-2}
+#mn .cover{overflow:hidden;justify-content:flex-end;min-height:clamp(594px,158vw,765px);background:#0b0a11}
+#mn .cover .pic{background-position:center 15%;animation:mnzoom 6s ease both}
+#mn .cover:before,#mn .frame:before,#mn .scene:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0a08111a,transparent 30%,#100e19ae 55%,#090910 98%)}
+#mn .cover:after,#mn .inner:after{content:"";position:absolute;inset:12px;pointer-events:none;border:1px solid #d5b68980;outline:1px solid #d5b68937;outline-offset:4px;background:linear-gradient(90deg,transparent,#ffe3bc,transparent) center top/65% 1px no-repeat,linear-gradient(90deg,transparent,#ffe3bc,transparent) center bottom/65% 1px no-repeat}
+#mn .gate{width:100%;padding:0 7% 10%}
+#mn .seal{width:min(80%,326px);aspect-ratio:1.905;overflow:hidden;filter:drop-shadow(0 2px 6px #070710);margin:12px auto 0}
+#mn .seal>div{width:115.84%;aspect-ratio:1.25;transform:translate(-5.7%,-20.3%);background:/*seal*/url("you/aaa.png") center/contain no-repeat;filter:invert(90%) sepia(31%) saturate(425%) hue-rotate(333deg) brightness(108%)}
+#mn .tag{font-size:clamp(16px,4.6vw,20px);letter-spacing:.15em;margin:16px auto 24px}
+#mn .ink{font:11px/1.6 Georgia,Iansui,"Noto Serif TC",serif;color:var(--gold);letter-spacing:.19em}
+#mn .gate .ink:first-child{font-size:clamp(8px,2.4vw,11px);letter-spacing:.01em;white-space:nowrap}
+#mn .gate .ink:last-child{margin-top:24px}
+#mn .key{max-width:310px;width:94%;margin:19px auto 12px;font-size:16px;min-height:46px;letter-spacing:.12em;background:linear-gradient(110deg,#c39f76,#f6e1bd 55%,#d4b383);outline:1px solid #d1b38e;outline-offset:3px;color:#211723}
+#mn .line,#mn .tabs,#mn .tr{display:flex;align-items:center;justify-content:space-between;border-bottom:var(--thin);background:#0e0d17}
+#mn .line{padding:3px 6%;gap:5px;z-index:4}
+#mn .line .ink{font-size:10px}
+#mn .line .brand{font:22px Georgia,serif;letter-spacing:.14em}
+#mn .tabs label,#mn .tr label{flex:1}
+#mn .on{background:linear-gradient(transparent,#f0d4b917);box-shadow:inset 0 -2px var(--gold)}
+#mn .scene,#mn .frame{position:relative;isolation:isolate;width:100%;aspect-ratio:1.17;display:flex;align-items:flex-end;text-align:left}
+#mn .scene:before,#mn .frame:before{background:linear-gradient(transparent 45%,#08061333 62%,#0e0d17 100%)}
+#mn .scene .pic{background-position:center 12%}
+#mn .cap{width:100%;padding:12px 7% 0;text-shadow:0 1px 8px #000}
+#mn .ttl{font:normal clamp(25px,7.6vw,34px)/1.45 Georgia,Iansui,"Noto Serif TC",serif;letter-spacing:.11em;margin:6px auto 14px}
+#mn .cap .ttl{margin:4px auto 0}
+#mn .copy,#mn .read{background:#0e0d17;padding:4% 7% 6%}
+#mn .copy>div:first-child,#mn .wine,#mn .list .hint{text-align:justify}
+#mn .saying{margin:16px 0;color:#e6d5cb;font-size:15px;line-height:1.9}
+#mn .curt:before,#mn .curt:after{content:"";position:absolute;inset:0 49.8% 0 0;z-index:5;pointer-events:none;background:repeating-linear-gradient(90deg,#070613,#211f2d 19%,#070611 29%);border-right:2px solid #ad926d;animation:mnopen 1.05s ease-in-out both}
+#mn .curt:after{inset:0 0 0 49.8%;border-left:2px solid #ad926d;--dir:104%}
+#mn .curt{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:6}
+#mn .inner{position:relative;padding:48px 8%;width:100%;margin:auto;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:stretch}
+#mn .hint{font-size:14px;color:#d4c6c5}
+#mn .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 6%;margin:32px auto;width:100%}
+#mn .grid label{display:block;font-size:16px}
+#mn .avatar{width:100%;aspect-ratio:1;background-size:cover;background-position:center;outline:var(--thin);outline-offset:4px;margin:0 0 13px;transition:transform .28s}
+#mn .grid label:hover .avatar{transform:translateY(-4px)}
+#mn .frame{aspect-ratio:2/3}
+#mn .frame:before{background:linear-gradient(transparent 60%,#0d0a11ab 83%,#0e0d17 100%)}
+#mn .frame .cap{padding-bottom:15px}
+#mn .frame .pic{background-position:center;background-size:contain;background-repeat:no-repeat}
+#mn .read{padding:0 3% 3%}
+#mn .paper,#mn .slip{position:relative;text-align:left;overflow-wrap:anywhere;background:linear-gradient(90deg,#97725852,transparent 6%,#fffae927 89%,#a0846336),repeating-linear-gradient(0deg,#79665613 0 1px,transparent 1px 30px),#f3e8d6;color:#41312f;padding:28px 7% 15px;font:16px/1.88 Iansui,"BiauKai","Kaiti TC","Noto Serif TC",serif;box-shadow:inset 0 0 0 7px #f2e5d5,inset 0 0 0 8px #ac8c6e6b}
+#mn .nt{color:#6e343c;text-align:center;font-size:19px;line-height:1.6;padding-bottom:12px;border-bottom:1px solid #98674e60}
+#mn p{margin:14px 0}
+#mn .num{text-align:center;color:#7c6148;font:italic 14px Georgia,serif;margin:22px 0 6px}
+#mn .post{position:relative;background:#f6dcae;color:#743236;box-shadow:1px 3px 6px #22161425;padding:15px 13px;margin:22px 0 18px;transform:rotate(-1.2deg);font:15px/1.85 Iansui,"BiauKai","Kaiti TC",serif;text-align:left}
+#mn .post:before{content:"";position:absolute;top:-7px;left:32%;width:36%;height:16px;transform:rotate(3deg);background:#c4ad83a1}
+#mn details{margin:9px 0;border-bottom:var(--thin);text-align:left}
+#mn summary{list-style:none;font-size:15px;color:var(--gold);padding:10px 22px 10px 0;position:relative}
+#mn summary::-webkit-details-marker{display:none}
+#mn summary:before{content:"℘　"}
+#mn summary:after{content:"＋";position:absolute;right:1px}
+#mn details[open]>summary:after{content:"－"}
+#mn details[open]>div{padding:8px 0 16px;animation:mnfade .42s}
+#mn .paper details{border-color:#8e605545}
+#mn .paper summary{color:#813b3b}
+#mn .paper summary:after{content:"";position:absolute;right:1px;top:15px;width:16px;height:16px;background:linear-gradient(135deg,transparent 45%,#bb9872 50%,#e0c59e);box-shadow:1px 1px 1px #a88464}
+#mn .paper details[open]>summary:after{transform:rotate(180deg)}
+#mn .other>div{font-family:"Noto Serif TC",serif;color:#424358;transform:rotate(.8deg)}
+#mn .paper .cross{margin:22px 0 0;border:1px solid #85534977;color:#73393d}
+#mn .tr{border-top:var(--thin);margin:18px 0 0}
+#mn .tr label+label{border-left:var(--thin)}
+#mn .rows{margin:19px 0;border-top:var(--thin)}
+#mn .row{border-bottom:var(--thin);min-height:55px;gap:18px;justify-content:flex-start;font:20px Georgia,Iansui,"Noto Serif TC",serif;letter-spacing:.03em;color:var(--milk)}
+#mn .row i{font:italic 14px Georgia,serif;color:var(--gold)}
+#mn .row span{margin-left:auto;color:var(--gold)}
+#mn .drink{--tone:#59362a;background:radial-gradient(ellipse at center 10%,var(--tone),#0e0d17 60%)}
+#mn .v1{--tone:#535262}#mn .v2{--tone:#63203b}#mn .v3{--tone:#284842}#mn .v4{--tone:#28233c}
+#mn .drink .ttl{font-style:normal;letter-spacing:.02em;margin-bottom:0}
+#mn .wine{border-top:var(--thin);padding:20px 0;font-size:15px}
+#mn .wine .hint{margin-top:8px}
+#mn .quote{border-left:2px solid #c7a8818f;color:#eee0c9;padding-left:15px;text-align:left;margin:20px 0}
+#mn .tail .saying{margin:18px 0}
+#mn .slip{transform:rotate(-1.6deg);text-align:center;margin:28px 0;padding:30px 8%;color:#634636}
+#mn .sign{font:italic 25px/2 Georgia,serif;margin:16px auto 5px;border-bottom:1px solid #694a2f99}
+@keyframes mnfade{from{opacity:.2}to{opacity:1}}
+@keyframes mnopen{to{transform:translateX(var(--dir,-104%))}}
+@keyframes mnzoom{from{transform:scale(1.045)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#mn *{animation:none!important;transition:none!important}#mn .curt{display:none}}
+#mn .still,#mn .swatch{display:block;background-position:center;background-size:contain;background-repeat:no-repeat;width:100%;position:relative}
+#mn .w0{background-image:/*w0*/url("folio/w0.webp")}#mn .w1{background-image:/*w1*/url("folio/w1.webp")}#mn .w2{background-image:/*w2*/url("folio/w2.webp")}#mn .w3{background-image:/*w3*/url("folio/w3.webp")}#mn .w4{background-image:/*w4*/url("folio/w4.webp")}
+#mn .avatar.p5{background-size:125%;background-position:64% 19%}
+#mn .scene.patrol{display:flex;flex-direction:column;align-items:start;justify-content:center;aspect-ratio:auto;background:linear-gradient(#0e0d17,#15131c)}
+#mn .walk{background-image:/*walk*/url("folio/walk.webp");aspect-ratio:16/9}
+#mn .patrol .cap{padding-top:20px}
+#mn .watch{background-image:/*watch*/url("folio/watch.webp");aspect-ratio:2/3;max-width:430px;margin:auto}
+#mn .glass{background-image:/*glass*/url("folio/glass.webp");aspect-ratio:3/4}
+#mn .hiss{margin:14px auto 0;background-image:/*hiss*/url("folio/hiss.webp");aspect-ratio:2/3;max-width:350px}
+#mn .instant{margin:auto;width:93%;padding:9px;position:relative;transform:rotate(1.4deg);background:#fffdf6;box-shadow:0 4px 11px #2714232e}
+#mn .instant:before{content:"";background:#dbbf9199;position:absolute;top:-9px;left:27%;width:46%;height:24px;z-index:1;transform:rotate(-4deg)}
+#mn .catnote{text-align:center;color:#843d46;font-size:15px;margin:10px 0 5px}
+#mn .row{min-height:66px;gap:clamp(8px,3vw,16px);font-size:clamp(16px,4.9vw,21px)}
+#mn .swatch{width:46px;flex:none;aspect-ratio:1;outline:1px solid #d5b38877;outline-offset:2px}
+#mn .plate{width:100%;align-self:center;text-align:center;padding:6% 6% 0}
+#mn .plate .still{aspect-ratio:1;outline:1px solid #d5b38888;outline-offset:4px;box-shadow:0 8px 30px #0005}
+#mn .verse{margin:23px auto 0;font-size:15px;color:#ebd7bf;text-wrap:balance}
+#mn .recipe,#mn .parting{padding:7% 7% 5%}
+#mn .drink .ttl{margin:3px 0 15px}
+#mn .folio{margin:auto;width:100%}
+#mn .parting .saying{margin:20px auto 28px}
+#mn .sign{overflow-wrap:anywhere}
+
+#mn .frame em,#mn .row em,#mn .drink:not(.v3) .ttl{font:normal clamp(29px,10vw,46px)/1.7 Ballet,"Snell Roundhand","Times New Roman",serif;font-variation-settings:"opsz" 36;letter-spacing:0}
+#mn .frame .ink em{font-size:clamp(23px,7.2vw,34px);vertical-align:middle}
+#mn .frame .ink{letter-spacing:.09em;font-size:13px}
+#mn .frame .ttl em{font-size:clamp(38px,11vw,50px);line-height:1.4}
+#mn .row em{font-size:clamp(20px,6.7vw,30px);padding:0 .2em}
+#mn .wb,#mn .paper b,#mn .sign{font:normal 26px/1.7 "Water Brush","Apple Chancery",Iansui,"Noto Serif TC",serif;letter-spacing:0}
+#mn .wb{display:inline-block;padding-right:.4em;vertical-align:middle}
+#mn .paper b{font-size:21px;text-wrap:balance}
+#mn .sign{overflow-wrap:anywhere}
+#mn .row{width:100%;gap:clamp(5px,2.15vw,10px);container-type:inline-size}
+#mn .row i,#mn .row span{flex:none;white-space:nowrap}
+#mn .row em{white-space:nowrap;padding:0 0 0 .16em;font-size:min(6.7vw,30px)}
+#mn .row:first-child em{font-size:min(5.9vw,30px)}
+@supports(width:1cqi){#mn .row em{font-size:min(6.7vw,30px,11.6cqi - 10.5px)}#mn .row:first-child em{font-size:min(30px,10cqi - 9px)}}
+</style><style>
+*{box-sizing:border-box}
+html{background:#090810;color-scheme:dark}
+body{margin:0;display:grid;align-items:center;justify-items:center;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at 48% 45%,#332938 0,transparent 72%),repeating-linear-gradient(108deg,#12111c,#090911 10%,#13111c 17%,#08080e 25%);padding:0}
+main{width:100%;min-width:0}
+#mn{box-shadow:0 25px 80px #000a}
+#mn .page{min-height:clamp(560px,100svh - 94px - env(safe-area-inset-bottom),820px)}#mn .cover{min-height:clamp(590px,100svh - 94px - env(safe-area-inset-bottom),820px)}
+#mn .line{position:sticky;top:0}
+#mn .bio{overflow:visible}
+#mn .tail .inner,#mn .list .inner,#mn .drink .inner{max-width:570px}
+#mn label:focus-visible,#mn summary:focus-visible,#mn button:focus-visible{outline:2px solid #deb678;outline-offset:2px}
+#mn .bio .frame:after{content:"翻看筆記　↓";font:13px/2 Georgia,Iansui,'Noto Serif TC',serif;position:absolute;right:7%;bottom:23px;letter-spacing:.08em;color:#ead6b9;text-shadow:0 1px 3px black;pointer-events:none}
+#mn .frame{cursor:pointer}
+#mn .read{scroll-margin-top:50px}
+#mn .foldbtn{font:14px/1.6 Iansui,"Noto Serif TC",serif;border:none;background:transparent;display:block;margin:12px 0 0 auto;min-height:36px;color:#6a3c32;padding:0;cursor:pointer}
+#mn .bookname{display:block;margin:auto;width:100%;min-width:0;text-align:center;border:0;background:none;font:inherit;color:#553333;border-radius:0}
+#mn .bookname::placeholder{color:#847364;font-size:14px}
+@media(min-width:800px){
+body{padding:1.5vh 0}
+#mn{max-width:min(94vw,1000px)}
+#mn .page{min-height:clamp(600px,86vh,800px)}
+#mn .cover{flex-direction:row;align-items:center;min-height:0;aspect-ratio:1.49}
+#mn .cover .pic{right:49%;background-position:center 17%}
+#mn .cover:before{background:linear-gradient(90deg,transparent 30%,#0d0c15 51%,#181725 74%,#0b0a11)}
+#mn .gate{width:53%;padding:3%;position:relative}
+#mn .gate:before,#mn .gate:after{display:block;content:"✦";font-size:17px;color:#d1b598;background:linear-gradient(90deg,transparent,#bb9f7177 40%,transparent 40% 60%,#bb9f7177 60%,transparent) center/100% 1px no-repeat;margin:0 auto 35px;width:60%}
+#mn .gate:after{margin:35px auto 0}
+#mn .seal{margin-top:27px}
+#mn .gate .key{width:65%}
+#mn .line{padding:6px 4%}
+#mn .split{display:grid;grid-template-columns:46% 54%;flex:1}
+#mn .scene,#mn .frame{aspect-ratio:auto;min-height:555px}#mn .bio .frame{height:min(65vw,calc(100svh - 156px));min-height:410px;position:sticky;top:57px;align-self:start}
+#mn .scene .pic{background-position:center}
+#mn .folio{display:grid;grid-template-columns:49% 51%;align-items:center}
+#mn .plate{padding:7% 3% 7% 10%}
+#mn .recipe{padding:7% 10% 7% 7%}
+#mn .parting{padding:10%}
+#mn .watch{margin:5% auto;width:90%}
+#mn .verse{margin-top:32px;letter-spacing:.08em}
+#mn .patrol{align-self:stretch}
+#mn .patrol .walk{background-size:cover;background-position:61% 50%;aspect-ratio:auto;flex:1}
+#mn .patrol .cap{padding-bottom:30px}
+#mn .drink .ttl{font-size:clamp(26px,3.5vw,36px)}
+#mn .copy{display:flex;flex-direction:column;justify-content:center;padding:10%;background:linear-gradient(125deg,#201c2c,#0f0e18 80%)}
+#mn .copy .key{width:90%}
+#mn .read{padding:14px 3% 20px}
+#mn .bio .frame{cursor:auto}#mn .bio .split{grid-template-columns:46% 54%}#mn .bio .pic{background-size:contain}
+#mn .bio .frame:after{content:none}
+#mn .frame .cap{padding-bottom:32px}#mn .frame .pic{background-color:#0e0d17}
+#mn .paper{padding:32px 8%}
+#mn .inner{max-width:760px;padding:52px 6%}
+#mn .index .grid{max-width:510px}
+#mn .avatar{margin-bottom:12px}
+#mn .drink .inner,#mn .list .inner,#mn .tail .inner{max-width:680px}
+#mn .page:not(.room,.bio,.cover){background-image:radial-gradient(ellipse at 50% 0%,var(--tone,#292333),transparent 75%),repeating-linear-gradient(95deg,#0e0d17,#14111c 10%,#0e0d17 20%)}
+}
+#mn .still[tabindex]{cursor:zoom-in}
+#mn .plate .still:after{position:absolute;bottom:10px;right:10px;content:"＋";width:30px;line-height:30px;font-size:19px;border-radius:50%;background:#0c0814a8;color:#fff;border:1px solid #e8c8a47a}
+#mn .still:focus-visible{outline:2px solid var(--gold)}
+#zoom{width:100%;height:100%;max-width:none;max-height:none;background:#08070bf5;border:0;padding:10px;margin:0;color:#f9e8cd;cursor:zoom-out}
+#zoom::backdrop{background:#08070b}
+#zoom[open]{display:grid;grid-template-rows:auto 1fr;gap:8px}
+#zoom header{display:flex;justify-content:space-between;align-items:center;font:17px/1.5 Georgia,"Noto Serif TC",serif;padding-left:10px}
+#zoom button{color:#f9e8cd;background:none;font-size:25px;width:44px;height:44px;border:1px solid #d2ac776b;cursor:pointer}
+#zoom div{background:center/contain no-repeat}
+body:has(#zoom[open]){overflow:hidden}
+@media(max-width:799px){#mn .drink{overflow:visible}#mn .watch{margin:0 auto}#mn .bye .parting{padding-top:4%}#mn .frame:has(.p5){aspect-ratio:1122/1402}}
+</style><link rel="icon" href="you/aaa.png"><style>@font-face{font-family:"Ballet";src:url("fonts/ballet.woff") format("woff");font-display:swap;}
+@font-face{font-family:"Water Brush";src:url("fonts/waterbrush.woff") format("woff");font-display:swap;}
+@font-face{font-family:"Iansui";src:url("fonts/iansui.woff") format("woff");font-display:swap;}
+@font-face{font-family:"Noto Serif TC";src:url("fonts/yan.woff") format("woff");font-display:swap;unicode-range:U+9EEB;}
+html{scroll-padding-bottom:110px}
+body{padding-bottom:calc(95px + env(safe-area-inset-bottom));box-sizing:border-box}
+#salon,#salon *{box-sizing:border-box}
+#salon{color:#f7e6d0;position:fixed;inset:auto 0 0;z-index:10;width:100%;max-width:520px;margin:auto;padding:6px 13px calc(4px + env(safe-area-inset-bottom));background:linear-gradient(125deg,#2b2538,#100f19 88%);border-top:1px solid #aa8b67;box-shadow:0 -4px 22px #1e101436;font:16px/1.4 Iansui,"Noto Serif TC",Georgia,serif}
+#salon [hidden]{display:none!important}
+#salon button{appearance:none;font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
+#salon :focus-visible{outline:2px solid #ffdaab;outline-offset:1px}
+#salon .strip,#salon .timeline,#salon .side{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#salon #listen{width:47px;height:47px;position:relative;display:grid;place-items:center;flex-shrink:0}
+#salon .disc{position:absolute;inset:1px;border-radius:50%;border:1px solid #d3a771;background:radial-gradient(circle,#79517b 0 33%,#f8c995 34% 36%,transparent 37%),conic-gradient(#24201f,#514444,#190f12,#3c252c,#20141b,#655852,#201418,#24201f);box-shadow:inset 0 0 0 3px #160e17aa,inset 0 0 0 4px #eac39133,inset 0 0 0 7px #1c0d1470}
+#salon.live .disc{animation:spinAAA 6s linear infinite}
+@keyframes spinAAA{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#salon.live .disc{animation:none}}
+#salon #playicon{position:relative;color:#fff0cb;font:12px Arial,sans-serif}
+#salon #tracklabel{text-align:left;min-width:0;flex:1;line-height:1.45}
+#salon #tracklabel>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+#salon #playing{color:#e8bf87;letter-spacing:.05em;font-size:13px}
+#salon #openlist{font-size:14px;letter-spacing:.04em;color:#f2d6ae;padding:10px 3px 10px 8px}
+#salon .timeline{color:#dcbd9c;font:12px Georgia,serif;font-variant-numeric:tabular-nums}
+#salon input[type=range]{height:25px;min-width:0;flex:1;accent-color:#e6bc84;cursor:pointer;margin:0}
+#salon #progress{appearance:none;height:26px;background:linear-gradient(90deg,#dec2a4 var(--pct,0%),#50435a var(--pct,0%)) center/100% 2px no-repeat}
+#progress::-webkit-slider-thumb{appearance:none;width:11px;height:11px;border-radius:50%;background:#f4cf99}
+#progress::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:#f4cf99;border:0}
+#salon #shade{position:fixed;inset:0 0 calc(85px + env(safe-area-inset-bottom));background:#190d1699;z-index:-1}
+#salon #list{position:absolute;inset:auto 0 calc(100% + 1px);background:linear-gradient(145deg,#2d263b,#110e1d 82%);max-height:calc(96vh - 100px);max-height:calc(96dvh - 100px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;padding:9px 5% 14px;border-top:1px solid #d2a671;border-radius:15px 15px 0 0;box-shadow:0 -12px 28px #1c0e1766}
+#salon .side{color:#f1cd99;letter-spacing:.05em;min-height:42px}
+#salon #exitlist{font:25px Georgia,serif;width:44px;height:44px}
+#salon #follow{display:block;width:100%;border:1px solid #cc9a6680;color:#f6d293;padding:8px}
+#salon #follow[aria-pressed=true]{background:#f9d1901a}
+#salon #listnote{font-size:13px;color:#dcc1aa;text-align:center;margin:8px auto 12px}
+#salon #tracks button{width:100%;text-align:left;font-size:15px;display:grid;grid-template-columns:23px 29% 1fr;align-items:center;gap:4px;min-height:47px;padding:7px 1px;border-top:1px solid #e0b17038}
+#salon #tracks small{color:#d4b38c;font:12px Georgia,serif}
+#salon #tracks span{color:#f8d4aa;font-family:Georgia,Iansui,"Noto Serif TC",serif}
+#salon #tracks button[aria-current=true]{color:#ffe4b3;background:#a186cc29}
+#salon #tracks button:active{background:#cf927255}
+#salon #tracks em{display:block;font:italic 12px/1.4 Georgia,serif;color:#d5bba4}
+@media(max-width:350px){#salon .strip{gap:6px}#salon #openlist span{display:none}#salon #openlist{min-width:42px}#salon #tracks button{font-size:14px}}
+
+#mn .gate .ink:last-child{margin-top:8px}#mn .gate #quiet{min-height:42px}
+#mn .gate .key{margin-bottom:7px}#mn .line{z-index:5}
+#salon{max-width:490px}#salon #tracks em{color:#c9bccc;line-height:1.55}
+#salon #tracks button{padding:10px 4px;grid-template-columns:24px 22% 1fr}
+#salon #tracklabel{font-size:15px}#salon .side:first-child span{letter-spacing:.13em}
+#salon #tracks button[aria-current=true] small{color:#ffdba9}
+#salon #openlist{flex:none}#salon #list{border-radius:3px}
+#salon #shade{position:fixed;inset:0 0 calc(84px + env(safe-area-inset-bottom))}
+body:has(#list:not([hidden])){overflow:hidden}
+@media(min-width:800px){#salon{max-width:min(94vw,1000px);padding-inline:3%}#salon #list{left:auto;width:min(520px,100%)}#salon #shade{position:fixed;inset:0 0 85px;height:auto}}
+@media(max-width:799px){#mn .page{overflow:visible}#mn .cover{overflow:hidden}}
+</style></head>
+<body><main><div id="mn"><input type="radio" name="mnb" id="mnhome" aria-label="封面" checked><div class="page cover"><div role="img" aria-label="Onyx" class="pic p1"></div><div class="gate"><div class="ink">A B Y S S　 ·　 A R C A N E　 ·　 A N O N Y M O U S</div><div class="seal"><div role="img" aria-label="A.A.A."></div></div><div class="tag">今晚，名字就留在門外。</div><label for="mnbar" class="key" id="enter">推開重門　♪</label><label for="mnbar" id="quiet">安靜入席</label><div class="ink">平日　 17 : 30　 —　 00 : 00</div></div></div><input type="radio" name="mnb" id="mnbar" aria-label="吧台"><div class="page room"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">ANONYMOUS</div><label for="mnleave">離席　›</label></div><div class="tabs"><label for="mnbar" class="on">吧台</label><label for="mnshade">影之席</label><label for="mnstage">舞台</label><label for="mnwall">書牆</label></div><div class="split"><div class="scene"><div role="img" aria-label="Onyx" class="pic p1"></div><div class="cap"><div class="ink">01　 /　 THE BAR</div><div class="ttl">吧台</div></div></div><div class="copy"><div>柑橘皮與陳年木頭的冷香漫過黑絨簾。有人替你讓出一張高腳椅，沒有人問你的名字。</div><div class="saying">「酒單？我們這裡沒有酒單。」</div><label for="mnlist" class="key">翻開櫃檯角落的薄冊　›</label><label for="mnindex">℘　翻開釉的筆記本</label></div></div><div class="curt"></div></div><input type="radio" name="mnb" id="mnshade" aria-label="影之席"><div class="page room"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">ANONYMOUS</div><label for="mnleave">離席　›</label></div><div class="tabs"><label for="mnbar">吧台</label><label for="mnshade" class="on">影之席</label><label for="mnstage">舞台</label><label for="mnwall">書牆</label></div><div class="split"><div class="scene patrol"><div class="still walk " role="img" aria-label="里耶亞在打烊前沿著吧台巡場"></div><div class="cap"><div class="ink">02　 /　 THE ALCOVE</div><div class="ttl">影之席</div></div></div><div class="copy"><div>檀木與茉莉的氣息沾在舊詩集上。讀到一半，有一行字動了起來。</div><div class="saying">長長的，毛茸茸的，從句尾慢慢掃回了句首。</div><label for="mnn5" class="key">看看是誰的尾巴　›</label><label for="mnindex">℘　翻開釉的筆記本</label></div></div></div><input type="radio" name="mnb" id="mnstage" aria-label="舞台"><div class="page room"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">ANONYMOUS</div><label for="mnleave">離席　›</label></div><div class="tabs"><label for="mnbar">吧台</label><label for="mnshade">影之席</label><label for="mnstage" class="on">舞台</label><label for="mnwall">書牆</label></div><div class="split"><div class="scene"><div role="img" aria-label="桑絨" class="pic p3"></div><div class="cap"><div class="ink">03　 /　 THE STAGE</div><div class="ttl">舞台</div></div></div><div class="copy"><div>淺藍燭火旁，木吉他斜倚著圓桌。第一句唱起時，在你指間輕轉的杯子停了下來。</div><div class="saying">副歌前的最後一句，他稍微停了一下。</div><label for="mnn3" class="key">釉好像知道為什麼　›</label><label for="mnindex">℘　翻開釉的筆記本</label></div></div></div><input type="radio" name="mnb" id="mnwall" aria-label="書牆"><div class="page room"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">ANONYMOUS</div><label for="mnleave">離席　›</label></div><div class="tabs"><label for="mnbar">吧台</label><label for="mnshade">影之席</label><label for="mnstage">舞台</label><label for="mnwall" class="on">書牆</label></div><div class="split"><div class="scene"><div role="img" aria-label="凌澂" class="pic p4"></div><div class="cap"><div class="ink">04　 /　 THE LIBRARY</div><div class="ttl">書牆</div></div></div><div class="copy"><div>所有的書脊都朝著牆。你順著書架往上看，身旁的常客卻把目光落在了第二層。</div><div class="saying">最左邊那一格，有道極細的縫。</div><label for="mnn4" class="key">翻看常客那一頁　›</label><label for="mnindex">℘　翻開釉的筆記本</label><details><summary>拉開那道縫</summary><div>薄荷糖的包裝紙折成了一艘小船。<label for="mnn5">讀讀釉的補註　›</label></div></details></div></div></div><input type="radio" name="mnb" id="mnindex" aria-label="釉的筆記本"><div class="page index"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">VOL.　Ⅰ</div><label for="mnleave">離席　›</label></div><div class="inner"><div class="ink">PRIVATE NOTES</div><div class="ttl">釉的筆記本</div><div class="hint">挑一張相片，翻到那一頁。</div><div class="grid"><label for="mnn0"><div class="avatar a0"></div><div>洛黫</div></label><label for="mnn1"><div class="avatar a1"></div><div>Onyx</div></label><label for="mnn2"><div class="avatar a2"></div><div>釉</div></label><label for="mnn3"><div class="avatar a3"></div><div>桑絨</div></label><label for="mnn4"><div class="avatar a4"></div><div>凌澂</div></label><label for="mnn5"><div class="avatar p5"></div><div>里耶亞</div></label></div><label for="mnbar">‹　把筆記本放回吧台</label></div></div><input type="radio" name="mnb" id="mnn0" aria-label="洛黫"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 01</div><label for="mnbar">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="洛黫" class="pic p0"></div><div class="cap"><div class="ink"><em>Ambrose</em>　·　店長兼調酒師</div><div class="ttl">洛黫</div></div></div><div class="read"><div class="paper"><div class="nt">℘　<s>[黫黫黫黫黫]</s> 不響的音叉　℘</div><p>我不是寫給誰看的。<br>也不是寫給我看的。<br>如果有天這頁不見了，說不定是他自己把它撕掉的。<br>我不會怪他。</p><p>他身上有灰塵的味道，不是髒的那種，是很久以前被收好的那種。</p><p>靴子踩過地板沒聲音，我試過偷學，結果扭到腳。</p><p>調酒方法不傳授，因為他說：「釉，這裡沒人該學會模仿。」</p><div class="post">→【註】他是不是知道我在偷記他手勢？（改天問）</div><details><summary>邊角筆記（被圈起）</summary><div>「老闆會看夢。」<br>「不是作夢，是觀看。」<br>「他說我染髮第二次的時候已經不是第一次的我，我說那你還記得第一次的我嗎，他沒回，里耶亞在咬椅腳。」</div></details><details class="other"><summary>奇怪留言（不是我寫的）</summary><div>「他喝的第一杯是我調的，但他不記得我了。」<br><br>——這句話是怎麼出現在這頁的？字跡不是我的。Onyx老師？不可能，他寫字沒這麼醜。</div></details><p>「當他開始問你『你還記得你為什麼來這裡嗎？』的時候，請記得轉身就走。」</p><label for="mnd4" class="cross">◈　Blackout　›</label><div class="num">—　1　—</div></div><div class="tr"><label for="mnn5">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn1">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnn1" aria-label="Onyx"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 02</div><label for="mnbar">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="Onyx" class="pic p1"></div><div class="cap"><div class="ink">主調酒師</div><div class="ttl"><em>Onyx</em></div></div></div><div class="read"><div class="paper"><div class="nt">℘　Onyx老師不會喝醉（他說的）　℘</div><p><span style="white-space:pre">(\_(\<br>(•- •)。</span>　（旁註：那上次那杯是誰在哭？）</p><p>他調酒的聲音像玻璃咬合，是那種很慢的、很準的「啪、啪」聲。</p><p>我問他怎麼知道配比要這樣調。他說：「味道會自己走過來。」</p><div class="post">→我試了一次，結果它走錯路了，變成蔥薑酒。</div><details><summary>邊角筆記（非常潦草）</summary><div>他不會記名字，卻總記得人喝過什麼酒。<br>我在心情糟的時候點了上次那杯，他沒給我那杯，給了新的。他說：「這個才是現在的你。」<br>然後我就更糟了（不是酒的錯，是我的錯）</div></details><details><summary>傳言（來源不明）</summary><div>「聽說那個男人調過一杯能讓人遺忘的酒。」<br>「有人喝完那杯後，三年沒再說過一句謊話。」<br>「但也有人只記得他笑的樣子，完全忘了自己來幹嘛。」<br><br>（圈註：這些是不是你們亂編的？誰記得老師笑起來什麼樣啊。）</div></details><details><summary>觀察紀錄（可能是夢）</summary><div>他寫過一張紙條：「不要告訴他們我還會彈鋼琴。」<br>那晚他調完酒後，手指在吧台敲了一段我聽不懂的節奏，像是在彈什麼消失的旋律。<br><br>（腳註：那不是鋼琴，是悔意。）</div></details><p>「老師，如果你真的能忘記一件事，那你會忘了誰的名字？」</p><label for="mnd3" class="cross">◈　知更　›</label><div class="num">—　2　—</div></div><div class="tr"><label for="mnn0">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn2">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnn2" aria-label="釉"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 03</div><label for="mnbar">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="釉" class="pic p2"></div><div class="cap"><div class="ink"><em>The Apprentice</em>　·　調酒學徒</div><div class="ttl">釉</div></div></div><div class="read"><div class="paper"><div class="nt">℘　<s>關於我自己</s>　℘</div><p>∞ 「別再數了」</p><p>我不是你們說的那樣。</p><p>我的頭髮原本不是這個顏色。</p><p>有人說這樣很吸睛。也有人問我是不是為了漂亮。<br>才不是。是為了借光。<br>你不懂的那種光——得從夜裡借，借來貼在眼尾那邊，藏在髮梢底下。<br>有時候會亮，有時候會閃，有時候——只是讓我不那麼像原來的自己。</p><details><summary>Liéa的行蹤紀錄</summary><div>偷吃我的貼紙三張，目前口吐顏色代碼。<br><br>昨天試圖搶走一本書，被我用假指標騙開了，但牠把我眼鏡藏起來報復。<br><br>牠好像真的知道哪些人是可以靠近的，哪些不是。有一次牠不肯讓Onyx老師進書牆區。</div></details><details><summary>剪貼</summary><div>我夢過自己坐在影子裡，書頁翻一半就能知道下一頁寫什麼。<br>可我醒來還是得把它寫下來，因為我怕哪天連這個夢都不見了。</div></details><details><summary>下方拼字（看起來像是她一邊玩拼字遊戲一邊寫的）</summary><div><b>I B R O K E T H E M I R R O R</b></div></details><p>「這不是筆記，也不是證據，只是我還記得的那些你們不想承認的部分。」</p><details><summary>頁面角落</summary><div>「如果再有人問我為什麼染這種顏色，我就讓Liéa咬他。」<br><small>（小字註：我知道你們在偷看，連翻到這頁都裝作不小心。）</small><div class="still hiss " role="img" aria-label="里耶亞朝偷看筆記的人哈氣"></div><div class="catnote">（我就說我知道你們在偷看。）</div></div></details><label for="mnd2" class="cross">◈　Velvet Night　›</label><div class="num">—　3　—</div></div><div class="tr"><label for="mnn1">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn3">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnn3" aria-label="桑絨"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 04</div><label for="mnstage">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="桑絨" class="pic p3"></div><div class="cap"><div class="ink"><em>Emmett</em>　·　駐唱歌手</div><div class="ttl">桑絨</div></div></div><div class="read"><div class="paper"><div class="nt">℘　他把光給了我一點點　℘</div><p>他唱歌的時候不太看人，但每一個人都以為他只看著自己。</p><p>我第一次注意到他，是因為有個人說他「像是會在月光下碎掉的人」，我覺得這句話很不準。<br>月光下碎掉的會是玻璃，而他比較像霜——<br>明明凝結過一整個夜晚，卻在日出前自己消失。</p><p>他給我一點光。</p><p>不是那種「很亮」的光，而是那種「剛好能看見自己影子」的光。<br>我說我不會唱歌，他說「你只是沒想讓人聽見」。<br>然後他就開始在我來不及說不的時候，彈了一段我從沒聽過的旋律。</p><details><summary>邊註</summary><div>他知道我寫這些。<br>但他假裝不知道。<br>就像他假裝從來沒聽見我說的那些話一樣。</div></details><details><summary>摺角紀錄</summary><div>他用的是同一條披肩，氣味從沒變過。<br><br>他不會直接拒絕別人，但會用「好像很忙」的方式消失。<br><br>他不喝我給的酒，但會偷偷放回吧檯下那瓶留了一半的紫蘇酒，像是在還什麼承諾一樣。</div></details><details><summary>像是結語但又不完全像</summary><div>「我把他畫進筆記裡，不是為了記住，是為了不要打擾他。」<br>「他連自己都不太想記得的時候，我就幫他記一下，這樣他如果哪天想問，我還可以唸給他聽。」</div></details><details><summary>Liéa註解（用紅色圈起來）</summary><div><span style="border:1px solid #a44841;border-radius:50%;padding:.4em">他摸我頭的時候手有一點抖。</span></div></details><div class="post">℘ 貼箋補記（看起來是後來貼上去的）<br>「他每次唱到副歌前最後一句都會稍微停一下。不是忘詞，是心虛。」<br>……有證據。真的有。</div><label for="mnd1" class="cross">◈　Dawn's Silence　›</label><div class="num">—　4　—</div></div><div class="tr"><label for="mnn2">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn4">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnn4" aria-label="凌澂"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 05</div><label for="mnwall">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="凌澂" class="pic p4"></div><div class="cap"><div class="ink"><em>Silvain</em>　·　書牆旁的常客</div><div class="ttl">凌澂</div></div></div><div class="read"><div class="paper"><div class="nt">℘　他們都說他像夢　℘</div><p>℘ 關於「他們兩個」，我還是得寫一點。</p><p>不是因為他們說了什麼，而是因為他們太安靜了。太安靜的東西總讓人不放心。</p><p>——但其實他就只是一個性格惡劣的大人而已。</p><p>他每次來都裝作不認識我。<br>⋯⋯這是什麼很有趣的遊戲嗎？<br>明明都管我管了十八年，問我頭髮是不是又染過、鞋子怎麼沒擦乾淨、口袋裡為什麼有糖紙。<br>糖紙還是他給的。然後他就一臉嚴肅地說「妳少吃點甜的」。</p><div class="post">（註：這種人真的會讓人牙痛。）</div><details><summary>邊角備註（太亂被劃掉重寫）</summary><div>他不是不記得我，他只是習慣把「照顧人」當成某種不說出口的責任。<br>可我知道啊——他每次看過來的時候，眼神裡會閃一下，那種「妳還在啊」的神情。<br>就像燈光在傍晚短暫亮一下，再藏起來。</div></details><details><summary>關於聲音</summary><div>他講話很輕，但很準。不是那種刺人的準，而是像把溫水倒進你耳朵裡的那種準。<br>他叫我名字的時候，會拖得稍微長一點，像是在想事情。<br>有一次他叫我「釉——」，後面什麼都沒說。我沒問他，但我知道那句話原本是「釉——別再這樣了」。<br><br>（我還是會這樣。）</div></details><details><summary>Liéa觀察紀錄</summary><div>牠對他完全沒戒心，還會把尾巴勾在他靴子旁邊。<br>我覺得牠在撒嬌。牠居然會撒嬌。這不公平。<br><br>（括號裡字跡歪七扭八，像是寫的時候手被抓癢了）</div></details><details><summary>摺角補記</summary><div>他在我最早染髮那年送了一本空白記事本給我，說「用不到也沒關係」。<br>結果我從來沒讓他看到我寫了什麼。<br>但我有偷夾一張紙條在最後一頁，上面寫「我知道你會看，這樣你就不會那麼擔心了吧」。<br><br>（這張紙條後來不見了。那頁變得有一點鬆，好像被翻過。嗯哼。）</div></details><details><summary>某次的對話</summary><div>我：「你都記得我的壞習慣嗎？」<br>他：「妳的壞習慣都在我這裡註冊過。」<br>我：「那你會不會也記得我的好習慣？」<br>他：「妳的好習慣都不太持久。」<br><br>（我才不承認我當時有笑出來。）</div></details><div class="post">他說我長大了，但還是像小時候一樣會亂跑。<br>我說：「那你要不要牽著我，不然我又跑遠了你會找不到。」<br>他愣了一下，然後敲我頭。<br><br>（我知道他不會放開的。）</div><div class="num">—　5　—</div></div><div class="tr"><label for="mnn3">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn5">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnn5" aria-label="里耶亞"><div class="page bio"><div class="line"><label for="mnindex">‹　相片索引</label><div class="ink">Ⅰ　 /　 06</div><label for="mnshade">回店內</label></div><div class="split"><div class="frame"><div role="img" aria-label="里耶亞" class="pic p5"></div><div class="cap"><div class="ink"><em>Liéa</em>　·　釉的緬因貓</div><div class="ttl">里耶亞</div></div></div><div class="read"><div class="paper"><div class="nt">℘　我的……小小Onyx老師　℘</div><p>牠不討厭他。</p><p>這就已經值得寫了。</p><p>里耶亞不是那種會無條件接納人的存在，尤其是那些會藏東西、不說話、身上有舊信味道的人。<br>但牠會跳到他桌上坐下來，背對他，像是在說：「你可以坐這裡，不會被我趕走。」</p><p>有一次我看見他偷偷從口袋裡拿出一顆糖，里耶亞沒吃，只是用鼻子碰了下。<br>他說：「原來你也知道什麼不能吃。」<br>我說：「你也是？」</p><p>他沒回答，但那天他離開前把那顆糖留在書架第二層最左邊，那裡只有熟人才知道有抽屜。</p><details><summary>→【補註】打開抽屜</summary><div>我後來打開來看過，是薄荷糖。包裝紙被他折成了小船的形狀，裡面還寫了一句話：<br><br>「如果你也不知道該怎麼開始，那就先把第一句話讓給我。」<br><br>我沒動那顆糖，但我記下了那句話。<br>……也許有一天，有人會想聽聽他們怎麼開始的。</div></details><details><summary>不該寫但還是寫了</summary><div>他說過他不習慣在白天說話，因為太亮的時候，很多話會變得太真。<br>可我想，說不定他是怕太真了，別人就知道他其實沒那麼冷靜。<br><br>我夢過他坐在樓梯底下寫東西，里耶亞在他膝蓋上睡著。那畫面很靜，靜到我不想靠近，怕一靠近就碎了。<br>所以我只是把它畫下來，夾在這頁後面。<br><br>這頁如果哪天不見了，應該是牠把它偷走的。<br>不是為了毀掉，只是想拿去給他看。<br><br>「有些人是會互相沉默的，不是因為沒話說，是因為太知道對方會懂。」</div></details><details><summary>Liéa紀錄</summary><div>今天看見牠在書牆後面咕嚕咕嚕叫，像在對誰說話。<br>我問：「你是不是在幫他保管什麼？」<br>牠沒回我，但咬了我一口，然後⋯⋯<br>跑去把那封沒寄出的信叼到我床上。<br><br>牠已經叛變了。</div></details><p>「如果你還記得怎麼開頭，那結尾就可以再想想。」</p><details><summary>夾在背面的拍立得</summary><div><div class="instant"><div class="still glass " role="img" aria-label="里耶亞若無其事地坐在倒下的玻璃杯中間"></div><div class="catnote">牠說杯子本來就躺著。</div></div></div></details><div class="num">—　6　—</div></div><div class="tr"><label for="mnn4">‹　前頁</label><label for="mnindex">相片索引</label><label for="mnn0">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnlist" aria-label="無名手記"><div class="page list"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">VOL.　Ⅱ</div><label for="mnleave">離席　›</label></div><div class="inner"><div class="ink">SANS NOM</div><div class="ttl">無名手記</div><div class="saying">A.A.A.沒有酒單——至少他們是這麼說的。</div><div class="hint">這似乎是某個常客留下來的個人紀錄，就放在櫃檯某個不起眼的角落，卻像是某種默許一般，等待著一段無聲的相遇。</div><div class="rows"><label for="mnd0" class="row"><i>01</i><div class="swatch w0"></div><em>Mr. Anonymous</em><span>›</span></label><label for="mnd1" class="row"><i>02</i><div class="swatch w1"></div><em>Dawn's Silence</em><span>›</span></label><label for="mnd2" class="row"><i>03</i><div class="swatch w2"></div><em>Velvet Night</em><span>›</span></label><label for="mnd3" class="row"><i>04</i><div class="swatch w3"></div>知更<span>›</span></label><label for="mnd4" class="row"><i>05</i><div class="swatch w4"></div><em>Blackout</em><span>›</span></label></div><label for="mnlast">翻到最後一頁　›</label><label for="mnbar">‹　放回櫃檯</label></div></div><input type="radio" name="mnb" id="mnd0" aria-label="Mr. Anonymous"><div class="page drink v0"><div class="line"><label for="mnlist">‹　回目錄</label><div class="ink">Ⅱ　 /　 01</div><label for="mnleave">離席　›</label></div><div class="folio"><div class="plate"><div class="still w0 " role="img" aria-label="Mr. Anonymous"></div><div class="verse">煙霧散去，杯底坐著久違的自己。</div></div><div class="recipe"><div class="ink">A.A.A.　 /　 SIGNATURE</div><div class="ttl">Mr. Anonymous</div><div class="wine"><div class="ink">意識消解度　■■■■□</div><div class="hint">黑麥威士忌、咖啡利口酒、煙燻糖漿</div><div class="quote">「存在的本質恰在於此—身處眾人之中，卻無人識你。猶如維特根斯坦所言，必須保持沉默之處，亦是最為本真之境。」</div><div>這款酒最適合那些想隱匿於世的夜行者。第一口如同走入無人識你的異鄉，最後一口則是與自己重逢的微妙平衡。</div></div><label for="mnbar">回到吧台　›</label><div class="tr"><label for="mnlist">‹　扉頁</label><label for="mnlist">回目錄</label><label for="mnd1">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnd1" aria-label="Dawn's Silence"><div class="page drink v1"><div class="line"><label for="mnlist">‹　回目錄</label><div class="ink">Ⅱ　 /　 02</div><label for="mnleave">離席　›</label></div><div class="folio"><div class="plate"><div class="still w1 " role="img" aria-label="Dawn's Silence"></div><div class="verse">橙香微苦，天在他換氣的那一瞬間亮了。</div></div><div class="recipe"><div class="ink">A.A.A.　 /　 N° 02</div><div class="ttl">Dawn's Silence</div><div class="wine"><div class="ink">意識消解度　■■□□□</div><div class="hint">君度橙酒、苦艾酒、柑橘苦精</div><div class="quote">「如波德萊爾筆下的黎明，既是終結亦是開始；不是話語的缺席，而是所有言說前的純粹存在狀態——那最接近本真的寧靜。」</div><div>最適合飲品結束的時刻。微苦但帶著希望，像是夜晚結束前的那一抹天光。曾有人說，這款酒能讓人在沉默中聽見自己真正的聲音。</div></div><label for="mnn3">℘　桑絨的那一頁　›</label><div class="tr"><label for="mnd0">‹　前頁</label><label for="mnlist">回目錄</label><label for="mnd2">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnd2" aria-label="Velvet Night"><div class="page drink v2"><div class="line"><label for="mnlist">‹　回目錄</label><div class="ink">Ⅱ　 /　 03</div><label for="mnleave">離席　›</label></div><div class="folio"><div class="plate"><div class="still w2 " role="img" aria-label="Velvet Night"></div><div class="verse">黑醋栗的甜柔軟如絲絨，再往前半步便是懸崖。</div></div><div class="recipe"><div class="ink">A.A.A.　 /　 N° 03</div><div class="ttl">Velvet Night</div><div class="wine"><div class="ink">意識消解度　■■■□□</div><div class="hint">煙燻威士忌、黑醋栗利口酒、白蘭地</div><div class="quote">「德希達所言的『延異』——黑夜不是光明的對立，而是使光明得以被感知的必要條件。絲絨般的質地，是讓邊界顯現的媒介。」</div><div>入口如絲綢滑過頸項，餘韻卻如同懸崖邊緣的風聲。適合那些喜歡在舒適與危險邊緣徘徊的人。此酒最好慢飲，讓每一層味道都有充分展現的空間。</div></div><label for="mnn2">℘　釉的那一頁　›</label><div class="tr"><label for="mnd1">‹　前頁</label><label for="mnlist">回目錄</label><label for="mnd3">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnd3" aria-label="知更"><div class="page drink v3"><div class="line"><label for="mnlist">‹　回目錄</label><div class="ink">Ⅱ　 /　 04</div><label for="mnleave">離席　›</label></div><div class="folio"><div class="plate"><div class="still w3 " role="img" aria-label="知更"></div><div class="verse">檸檬皮輕輕一折，遺落的記憶先於你醒來。</div></div><div class="recipe"><div class="ink">A.A.A.　 /　 N° 04</div><div class="ttl">知更</div><div class="wine"><div class="ink">意識消解度　■■■□□</div><div class="hint">琴酒、艾草苦艾酒、檸檬皮油</div><div class="quote">「如海德格爾探問的『存在之謎』——初時苦澀難解，漸入佳境時又轉為清明，最終留下的不是答案，而是更深的追問。」</div><div>一種奇妙的體驗。飲後彷彿能聽見遺落的記憶在耳邊低語，卻又捕捉不到具體內容。尤其適合獨自一人的冬夜。</div></div><label for="mnn1">℘　Onyx的那一頁　›</label><div class="tr"><label for="mnd2">‹　前頁</label><label for="mnlist">回目錄</label><label for="mnd4">後頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnd4" aria-label="Blackout"><div class="page drink v4"><div class="line"><label for="mnlist">‹　回目錄</label><div class="ink">Ⅱ　 /　 05</div><label for="mnleave">離席　›</label></div><div class="folio"><div class="plate"><div class="still w4 " role="img" aria-label="Blackout"></div><div class="verse">喉間尚且滾燙，十四行詩已一字不剩。</div></div><div class="recipe"><div class="ink">A.A.A.　 /　 N° 05</div><div class="ttl">Blackout</div><div class="wine"><div class="ink">意識消解度　■■■■■</div><div class="hint">巴爾幹176伏特加、苦艾酒、黑胡椒糖漿</div><div class="quote">「尼采說過『若凝視深淵太久，深淵亦回以凝視』。此酒則是那凝視的終點——一個忘卻所有回視的契機。」</div><div>謹慎品嘗。這不是酒，是短暫的遺忘儀式。曾見過一位文學教授一口下肚後，竟忘記了自己最鍾愛的十四行詩。有趣的是，隔日清醒後，他重寫的版本反而更勝從前。</div></div><label for="mnn0">℘　洛黫的那一頁　›</label><div class="tr"><label for="mnd3">‹　前頁</label><label for="mnlist">回目錄</label><label for="mnlast">尾頁　›</label></div></div></div></div><input type="radio" name="mnb" id="mnlast" aria-label="角落的字跡"><div class="page tail"><div class="line"><label for="mnhome" class="brand">A.A.A.</label><div class="ink">VOL.　Ⅱ</div><label for="mnleave">離席　›</label></div><div class="inner"><div class="ink">ÉPILOGUE</div><div class="quote">對那些在深淵中尋找意義的靈魂：<br>這不是酒單，而是旅途的航標。飲之有度，懂之無涯。<br><br>若你讀到此處，我們已然相識。</div><details><summary>角落有一行潦草字跡</summary><div><div class="post">別太認真看舅舅的胡言亂語啦！他就愛裝深沉。<br><span class="wb">PS: Velvet Night</span>真的很好喝，但他從不承認那是他的最愛。</div><label for="mnd2">翻回 Velvet Night　›</label></div></details><label for="mnleave" class="key">闔上薄冊，準備離席　›</label><label for="mnlist">‹　回目錄</label></div></div><input type="radio" name="mnb" id="mnleave" aria-label="臨走以前"><div class="page bye"><div class="folio"><div class="still watch " role="img" aria-label="里耶亞守在 A.A.A. 店徽前"></div><div class="parting"><div class="ink">A.A.A.　 /　 LAST CALL</div><div class="ttl">臨走以前</div><div class="saying">有人替你掀起了黑絨簾。<br>你穿好外套，在門邊停了一下。<br>方才巡過場的那雙眼睛，還在看你。</div><label for="mnbook" class="key">「我下次還會再來。」　›</label><label for="mnout">輕輕點頭，推門離開</label><label for="mnbar">‹　再坐一會兒</label></div></div></div><input type="radio" name="mnb" id="mnbook" aria-label="一冊薄簿"><div class="page tail"><div class="inner"><div class="ink">A.A.A.　 /　 GUEST BOOK</div><div class="ttl">一冊薄簿</div><div class="saying">這才有人把它推到你面前。<br>鋼筆就擱在空白的那一行旁邊。</div><div class="slip">℘　訪客登記冊　℘<div class="sign">　</div></div><label for="mnsigned" class="key">提筆署名　›</label><label for="mnempty">讓這一行留白</label><label for="mnleave">‹　合上登記冊</label></div></div><input type="radio" name="mnb" id="mnsigned" aria-label="墨水乾了。"><div class="page tail"><div class="inner"><div class="ink">A.A.A.　 /　 À BIENTÔT</div><div class="ttl">墨水乾了。</div><div class="slip">℘　訪客登記冊　℘<div class="sign"><span id="signature">訪客</span></div></div><div class="saying">那一頁在燈下多停了一會兒，才被輕輕闔上。<br><br>「晚安。」</div><label for="mnhome" class="key">回到門外　›</label><label for="mnbook">‹　重選</label></div></div><input type="radio" name="mnb" id="mnempty" aria-label="那一行依舊空著。"><div class="page tail"><div class="inner"><div class="ink">A.A.A.　 /　 À BIENTÔT</div><div class="ttl">那一行依舊空著。</div><div class="slip">℘　訪客登記冊　℘<div class="sign">　</div></div><div class="saying">筆被收回原處。替你挑起簾子的那隻手，依然耐心地等在門旁。<br><br>「晚安。」</div><label for="mnhome" class="key">回到門外　›</label><label for="mnbook">‹　重選</label></div></div><input type="radio" name="mnb" id="mnout" aria-label="門外又有了聲音。"><div class="page tail"><div class="inner"><div class="ink">A.A.A.　 /　 À BIENTÔT</div><div class="ttl">門外又有了聲音。</div><div class="seal"><div role="img" aria-label="A.A.A."></div></div><div class="saying">走到街心才想起來，今晚，沒有人問過你的名字。<br><br>「晚安。」</div><label for="mnhome" class="key">回到門外　›</label></div></div></div></main><section id="salon" aria-label="酒吧音樂">
+ <audio id="deck" preload="none" loop></audio>
+ <div class="strip">
+  <button id="listen" type="button" aria-label="播放音樂"><span class="disc"></span><span id="playicon">▶</span></button>
+  <button type="button" id="tracklabel" aria-label="播放音樂"><small id="playing">輕觸播放音樂</small><span id="tune"></span></button>
+  <button type="button" id="openlist" aria-controls="list" aria-expanded="false"><span>曲目</span> ☰</button>
+ </div>
+ <div class="timeline"><span id="elapsed">0:00</span><input id="progress" type="range" min="0" step="0.1" value="0" aria-label="播放進度"><span id="total"></span></div>
+ <div id="shade" hidden></div>
+ <section id="list" aria-label="六首曲目" hidden>
+  <div class="side"><span>A.A.A.　℘　今夜的曲目</span><button id="exitlist" type="button" aria-label="關閉曲目">×</button></div>
+  <button type="button" id="follow">隨翻頁換曲</button>
+  <div id="listnote">點選下方任一首，翻頁時就會繼續聽這首。</div>
+  <div id="tracks"></div>
+  <label class="side">音量<input id="gain" type="range" min="0" max="100" value="55" aria-label="音量"></label>
+ </section>
+</section>
+<dialog id="zoom" aria-labelledby="caption"><header><span id="caption"></span><button aria-label="關閉大圖">×</button></header><div></div></dialog>
+<script>
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
+const root=q('#mn'),reduced=matchMedia('(prefers-reduced-motion:reduce)');
+qa('#mn label').forEach(e=>{
+ e.tabIndex=0;e.setAttribute('role','button');
+ e.onkeydown=v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();e.click()}}
+});
+qa('.bio .frame').forEach(f=>f.onclick=()=>{if(innerWidth<800)f.nextElementSibling.scrollIntoView({behavior:reduced.matches?'auto':'smooth'})});
+qa('.paper').forEach(p=>{
+ let b=document.createElement('button');b.className='foldbtn';
+ const all=[...p.querySelectorAll('details')],expanded=()=>all.every(x=>x.open);
+ const refresh=()=>b.textContent=expanded()?'收好所有摺角　−':'掀開所有摺角　＋';
+ b.onclick=()=>{let on=!expanded();all.forEach(x=>x.open=on);refresh()};
+ all.forEach(x=>x.ontoggle=refresh);p.querySelector('.nt').after(b);refresh();
+});
+const pen=document.createElement('input');
+pen.placeholder='在這一行署名';pen.className='bookname';pen.maxLength=20;pen.autocomplete='off';pen.setAttribute('aria-label','署名，只顯示於此頁');
+q('#mnbook + .page .sign').replaceChildren(pen);
+pen.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();q('#mnsigned').click()}};
+qa('#mn input[type=radio]').forEach(el=>{el.tabIndex=-1;el.addEventListener('change',()=>{
+ if(!el.checked)return;
+ const p=el.nextElementSibling, r=p.querySelector('.read');
+ if(r)r.scrollTop=0;
+ if(el.id==='mnsigned')q('#signature').textContent=pen.value.trim()||'訪客';
+ if(el.id==='mnhome'){pen.value='';q('#signature').textContent='訪客';qa('details').forEach(d=>d.open=false)}
+ window.scrollTo(0,0);p.tabIndex=-1;p.style.outline='none';p.focus({preventScroll:true});
+})});
+const zoom=q('#zoom');
+if(typeof zoom.showModal==='function'){
+ qa('#mn .still').forEach(img=>{
+  img.tabIndex=0;
+  img.setAttribute('role','button');img.setAttribute('aria-haspopup','dialog');
+  img.onclick=()=>{
+   q('#caption').textContent=img.getAttribute('aria-label');
+   zoom.querySelector('div').style.backgroundImage=getComputedStyle(img).backgroundImage;
+   zoom.showModal();
+  };
+  img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}};
+ });
+ zoom.onclick=()=>zoom.close()
+}
+</script><script>(()=>{
+'use strict';
+const songs=[{"key": "bar", "label": "A.A.A.", "by": "巴伯", "title": "弦樂慢板", "subtitle": "S. Barber · Adagio for Strings", "seconds": 495}, {"key": "onyx", "label": "Onyx", "by": "蕭邦", "title": "夜曲，Op. 48 No. 1", "subtitle": "F. Chopin · Nocturne en do mineur, Op. 48 n° 1", "seconds": 363}, {"key": "you", "label": "釉", "by": "柴可夫斯基", "title": "糖梅仙子之舞", "subtitle": "P. I. Tchaikovsky · Danse de la Fée-Dragée", "seconds": 130}, {"key": "emmett", "label": "桑絨", "by": "佛瑞", "title": "夢後", "subtitle": "G. Fauré · Après un rêve, Op. 7, No. 1", "seconds": 191}, {"key": "ambrose", "label": "洛黫", "by": "貝多芬", "title": "月光奏鳴曲・第一樂章", "subtitle": "L. van Beethoven · Mondscheinsonate, Op. 27, No. 2 — I. Adagio sostenuto", "seconds": 364}, {"key": "silvain", "label": "凌澂", "by": "巴赫", "title": "哥德堡變奏曲・詠嘆調", "subtitle": "J. S. Bach · Goldberg-Variationen, BWV 988 — Aria", "seconds": 256}], el=k=>document.getElementById(k), audio=el('deck'), progress=el('progress'), volume=el('gain');
+const room=()=>document.querySelector('#mn input[name=mnb]:checked').id.slice(2);
+const score={n0:4,n1:1,n2:2,n3:3,n4:5,d0:0,d1:3,d2:2,d3:1,d4:4,stage:3,wall:5};
+function tuneFor(scene){return score[scene]??0}
+const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const saved=songs.map(()=>0);
+let current=tuneFor(room()), loaded=-1, follow=true, active=false, started=false, token=0, pending=0, issue='', fade=0;
+const buttons=songs.map((x,i)=>{
+ const b=document.createElement('button');b.type='button';
+ const n=document.createElement('small'),label=document.createElement('span'),title=document.createElement('div');
+ label.textContent=x.label;title.textContent=x.by+" · "+x.title;
+ if(x.subtitle){const em=document.createElement('em');em.textContent=x.subtitle;title.append(em)}
+ b.append(n,label,title);
+ b.onclick=()=>{follow=false;select(i,true);menu(false)};
+ el('tracks').append(b);return b;
+});
+function show(){
+ const song=songs[current];
+ el('salon').classList.toggle('live',active);
+ el('playicon').textContent=active?'Ⅱ':'▶';
+ for(let id of ['listen','tracklabel'])el(id).setAttribute('aria-label',active?'暫停音樂':'播放音樂');
+ el('playing').textContent=issue||(!started?'輕觸播放音樂':(active?(follow?'隨頁播放':'固定曲目'):'已暫停'))+'　·　'+song.label;
+ el('tune').textContent=song.by+'  ·  '+song.title;el('tracklabel').setAttribute('aria-label',(active?'暫停':'播放')+song.label+'，'+song.title);
+ el('follow').setAttribute('aria-pressed',String(follow));
+ el('follow').textContent=follow?'✓　隨翻頁換曲':'恢復隨翻頁換曲';
+ el('listnote').textContent=follow?'點選下方任一首，翻頁時就會繼續聽這首。':'已固定曲目。點上方按鈕，回到這一頁的音樂。';
+ buttons.forEach((b,i)=>{b.setAttribute('aria-current',String(i===current));b.firstChild.textContent=i===current?'♪':String(i+1).padStart(2,'0')});
+ tick();
+}
+function tick(){
+ const ready=loaded===current && audio.readyState>=1;
+ const total=ready&&Number.isFinite(audio.duration)?audio.duration:songs[current].seconds;
+ const t=ready?audio.currentTime:saved[current];
+ el('elapsed').textContent=time(t);el('total').textContent=time(total);
+ progress.max=total;progress.value=t;progress.style.setProperty('--pct',100*t/total+'%')
+}
+function src(i){return 'music/'+songs[i].key+'.mp3'}
+function stopFade(){cancelAnimationFrame(fade);fade=0}
+function fadeIn(){
+ stopFade();const start=performance.now();
+ const step=()=>{const f=Math.min(1,(performance.now()-start)/450);
+ audio.volume=Math.max(0,Math.min(1,f*volume.value/100));if(f<1)fade=requestAnimationFrame(step)};
+ step()
+}
+function select(i,play){
+ const seq=++token;issue='';stopFade();
+ if(i!==current){
+  if(loaded===current && audio.readyState>=1)saved[current]=audio.currentTime;
+  audio.pause();current=i;loaded=-1;
+  audio.removeAttribute('src');audio.load();
+  
+ }
+ active=play;
+ if(!play){audio.pause();show();return}
+ started=true;
+ try{
+  if(loaded!==i){
+   pending=saved[i];audio.src=src(i);loaded=i;
+  }
+  audio.volume=0;show();
+  Promise.resolve(audio.play()).then(()=>{if(seq===token)fadeIn()}).catch(()=>fail(seq));
+ }catch(e){fail(seq)}
+}
+function fail(seq){if(seq!==token)return;active=false;issue='輕觸重試';loaded=-1;show()}
+audio.onloadedmetadata=()=>{
+ if(loaded!==current)return;
+ if(pending>0 && pending<audio.duration)audio.currentTime=pending;
+ pending=0;tick()
+};
+audio.ontimeupdate=tick;
+audio.onpause=()=>{if(active&&audio.paused&&loaded===current){active=false;token++;stopFade();show()}};
+audio.onplay=()=>{if(!active&&!audio.paused){active=true;started=true;audio.volume=volume.value/100;show()}};
+audio.onerror=()=>{if(loaded===current&&audio.error)fail(token)};
+progress.oninput=()=>{
+ saved[current]=Number(progress.value);if(loaded===current&&audio.readyState>=1)audio.currentTime=saved[current];else pending=saved[current];
+ tick()
+};
+volume.oninput=()=>{stopFade();audio.volume=volume.value/100};
+el('listen').onclick=el('tracklabel').onclick=()=>select(current,!active);
+function menu(open){
+ el('list').hidden=el('shade').hidden=!open;
+ document.querySelector('main').inert=open;
+ if(open)el('list').scrollTop=0;
+ el('openlist').setAttribute('aria-expanded',String(open));
+ (open?el('exitlist'):el('openlist')).focus({preventScroll:true})
+}
+el('openlist').onclick=()=>menu(el('list').hidden);
+el('exitlist').onclick=el('shade').onclick=()=>menu(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!el('list').hidden)menu(false)});
+el('follow').onclick=()=>{follow=true;select(tuneFor(room()),active);menu(false)};
+el('mn').addEventListener('change',e=>{
+ if(e.target.name!=='mnb'||!e.target.checked)return;
+ const next=tuneFor(room());
+ if(follow&&current!==next)select(next,active);
+ window.scrollTo(0,0)
+});
+el('enter').onclick=()=>{if(!active)select(current,true)};
+el('quiet').onclick=()=>select(current,false);
+show()
+})();
+</script></body></html>
